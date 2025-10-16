@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Techno_Hub | Toko Elektronik Ponsel Terbaik</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb;
+        }
+        .scrollbar-hidden::-webkit-scrollbar {
+            display: none;
+        }
+        .scrollbar-hidden {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4 md:justify-start md:space-x-10">
+                
+                <div class="flex justify-start lg:w-0 lg:flex-1">
+                    <a href="#" class="flex items-center space-x-2">
+                        <svg class="h-8 w-8 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2zM8 10h8" />
+                        </svg>
+                        <span class="text-2xl font-extrabold text-gray-900 tracking-tight">Techno_Hub</span>
+                    </a>
+                </div>
+
+                <nav class="hidden md:flex space-x-10 text-base font-medium text-gray-500">
+                    <a href="#" class="hover:text-indigo-600 transition duration-150 ease-in-out px-3 py-2 rounded-lg">Beranda</a>
+                    <a href="#produk-unggulan" class="hover:text-indigo-600 transition duration-150 ease-in-out px-3 py-2 rounded-lg">Produk</a>
+                    <a href="#merek" class="hover:text-indigo-600 transition duration-150 ease-in-out px-3 py-2 rounded-lg">Merek</a>
+                    <a href="#" class="hover:text-indigo-600 transition duration-150 ease-in-out px-3 py-2 rounded-lg">Tentang Kami</a>
+                    <a href="#" class="hover:text-indigo-600 transition duration-150 ease-in-out px-3 py-2 rounded-lg">Kontak</a>
+                </nav>
+
+                <div class="flex items-center justify-end md:flex-1 lg:w-0">
+                    <div class="hidden md:block relative mr-4">
+                        <input type="text" placeholder="Cari Ponsel..." class="py-2 pl-10 pr-4 w-48 border border-gray-200 rounded-full focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm">
+                        <svg class="w-5 h-5 absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </div>
+
+                    <button class="text-gray-500 hover:text-indigo-600 p-2 rounded-full transition duration-150 ease-in-out">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                        </svg>
+                    </button>
+
+                    <button id="mobile-menu-button" class="md:hidden ml-3 p-2 text-gray-500 hover:text-indigo-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500" aria-expanded="false">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" id="menu-icon">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                        <svg class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" id="close-icon">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden absolute w-full bg-white shadow-xl">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Beranda</a>
+                <a href="#produk-unggulan" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Produk</a>
+                <a href="#merek" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Merek</a>
+                <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Tentang Kami</a>
+                <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Kontak</a>
+            </div>
+            <div class="p-4 border-t border-gray-100">
+                <input type="text" placeholder="Cari Ponsel..." class="w-full py-2 px-4 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="bg-indigo-700 text-white py-16 md:py-24 rounded-b-xl shadow-xl">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-4 leading-tight">
+                    Gadget Terbaru, Harga Terbaik
+                </h1>
+                <p class="text-xl sm:text-2xl mb-8 opacity-90">
+                    Temukan Ponsel Impian Anda dari Samsung, iPhone, Xiaomi, dan Lainnya.
+                </p>
+                <a href="#produk-unggulan" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-full shadow-lg text-indigo-700 bg-white hover:bg-gray-100 transition duration-300 ease-in-out transform hover:scale-105">
+                    Lihat Semua Produk
+                </a>
+            </div>
+        </section>
+
+        <!-- BAGIAN MEREK UNGGULAN: HANYA MENAMPILKAN SAMSUNG, IPHONE, DAN XIAOMI -->
+        <section id="merek" class="py-12 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-2xl font-bold text-center text-gray-800 mb-8">3 Merek Ponsel Populer</h2>
+                <!-- Gunakan layout yang menyesuaikan jumlah merek -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 justify-items-center max-w-4xl mx-auto">
+                    
+                    <!-- Merek 1: Samsung (Jalur Lokal Relatif) -->
+                    <div class="flex flex-col items-center p-6 rounded-xl bg-gray-50 hover:shadow-lg transition duration-300 w-full">
+                        <!-- Path simulasi gambar lokal -->
+                        <img src="logo-samsung.jpg" alt="Logo Samsung" class="h-20 w-20 object-contain mb-3">
+                        <span class="mt-2 text-xl font-bold text-gray-700">Samsung</span>
+                    </div>
+                    
+                    <!-- Merek 2: Apple (Jalur Lokal Relatif) -->
+                    <div class="flex flex-col items-center p-6 rounded-xl bg-gray-50 hover:shadow-lg transition duration-300 w-full">
+                        <!-- Path simulasi gambar lokal -->
+                        <img src="logo-apple.jpg" alt="Logo Apple" class="h-20 w-20 object-contain mb-3">
+                        <span class="mt-2 text-xl font-bold text-gray-700">iPhone</span>
+                    </div>
+                    
+                    <!-- Merek 3: Xiaomi (Jalur Lokal Relatif) -->
+                    <div class="flex flex-col items-center p-6 rounded-xl bg-gray-50 hover:shadow-lg transition duration-300 w-full">
+                        <!-- Path simulasi gambar lokal -->
+                        <img src="logo-xiaomi.jpg" alt="Logo Xiaomi" class="h-20 w-20 object-contain mb-3">
+                        <span class="mt-2 text-xl font-bold text-gray-700">Xiaomi</span>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+
+        <!-- BAGIAN PRODUK UNGGULAN (tetap menggunakan placeholder untuk visual) -->
+        <section id="produk-unggulan" class="py-12 md:py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-extrabold text-gray-900 mb-8 text-center">Produk Unggulan Pilihan</h2>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                    <!-- Kartu Produk 1: iPhone 15 Pro -->
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition duration-300 overflow-hidden border border-gray-100">
+                        <!-- URL placeholder yang dapat diakses -->
+                        <img src="iphone-1.jpg" alt="iPhone 15 Pro" class="w-full h-48 object-cover">
+                        <div class="p-5">
+                            <span class="text-sm font-semibold text-indigo-600">Apple</span>
+                            <h3 class="mt-1 text-xl font-bold text-gray-900">iPhone 15 Pro</h3>
+                            <p class="mt-2 text-2xl font-extrabold text-indigo-700">Rp 19.999.000</p>
+                            <button onclick="addToCart('iPhone 15 Pro')" class="mt-4 w-full bg-indigo-600 text-white py-2 rounded-lg font-semibold hover:bg-indigo-700 transition duration-200">
+                                Beli Sekarang
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Kartu Produk 2: Samsung Galaxy S24 Ultra -->
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition duration-300 overflow-hidden border border-gray-100">
+                        <!-- URL placeholder yang dapat diakses -->
+                        <img src="samsung-1.jpg" alt="Samsung Galaxy S24 Ultra" class="w-full h-48 object-cover">
+                        <div class="p-5">
+                            <span class="text-sm font-semibold text-indigo-600">Samsung</span>
+                            <h3 class="mt-1 text-xl font-bold text-gray-900">Galaxy S24 Ultra</h3>
+                            <p class="mt-2 text-2xl font-extrabold text-indigo-700">Rp 17.499.000</p>
+                            <button onclick="addToCart('Samsung Galaxy S24 Ultra')" class="mt-4 w-full bg-indigo-600 text-white py-2 rounded-lg font-semibold hover:bg-indigo-700 transition duration-200">
+                                Beli Sekarang
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Kartu Produk 3: Xiaomi 14 Pro -->
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition duration-300 overflow-hidden border border-gray-100">
+                        <!-- URL placeholder yang dapat diakses -->
+                        <img src="poco-1.jpg" alt="Xiaomi 14 Pro" class="w-full h-48 object-cover">
+                        <div class="p-5">
+                            <span class="text-sm font-semibold text-indigo-600">Xiaomi</span>
+                            <h3 class="mt-1 text-xl font-bold text-gray-900">Xiaomi 14 Pro</h3>
+                            <p class="mt-2 text-2xl font-extrabold text-indigo-700">Rp 11.299.000</p>
+                            <button onclick="addToCart('Xiaomi 14 Pro')" class="mt-4 w-full bg-indigo-600 text-white py-2 rounded-lg font-semibold hover:bg-indigo-700 transition duration-200">
+                                Beli Sekarang
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Kartu Produk 4 : Xiaomi -->
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition duration-300 overflow-hidden border border-gray-100">
+                        <!-- URL placeholder yang dapat diakses -->
+                        <img src="vivo-1.jpg" alt="Xiaomi" class="w-full h-48 object-cover">
+                        <div class="p-5">
+                            <span class="text-sm font-semibold text-indigo-600">Oppo</span>
+                            <h3 class="mt-1 text-xl font-bold text-gray-900">Xiaomi</h3>
+                            <p class="mt-2 text-2xl font-extrabold text-indigo-700">Rp 9.899.000</p>
+                            <button onclick="addToCart('Oppo Find X7')" class="mt-4 w-full bg-indigo-600 text-white py-2 rounded-lg font-semibold hover:bg-indigo-700 transition duration-200">
+                                Beli Sekarang
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 bg-indigo-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                    
+                    <div class="bg-white p-6 rounded-xl shadow-md">
+                        <svg class="h-10 w-10 text-indigo-600 mx-auto mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                        </svg>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Pengiriman Kilat</h3>
+                        <p class="text-gray-600">Kami menjamin pengiriman cepat dan aman ke seluruh Indonesia.</p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl shadow-md">
+                        <svg class="h-10 w-10 text-indigo-600 mx-auto mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-9.618 3.04A12.023 12.023 0 002.944 12c0 2.899 1.13 5.568 2.944 7.66C7.027 21.056 9.427 22 12 22c2.573 0 4.973-.944 6.112-2.34C20.016 17.568 21 14.899 21 12c0-2.899-.944-5.568-2.34-7.66z" />
+                        </svg>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Garansi Resmi 1 Tahun</h3>
+                        <p class="text-gray-600">Semua produk kami dijamin asli dan bergaransi resmi pabrik.</p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl shadow-md">
+                        <svg class="h-10 w-10 text-indigo-600 mx-auto mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1.994 1.994 0 01-1.414-.586M19 8a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m0-8h.01M9 16h.01" />
+                        </svg>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Dukungan 24/7</h3>
+                        <p class="text-gray-600">Tim kami siap membantu Anda kapan saja untuk semua pertanyaan.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white mt-12">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-indigo-400">Perusahaan</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-indigo-500 transition duration-150">Tentang Kami</a></li>
+                        <li><a href="#" class="hover:text-indigo-500 transition duration-150">Karir</a></li>
+                        <li><a href="#" class="hover:text-indigo-500 transition duration-150">Blog</a></li>
+                        <li><a href="#" class="hover:text-indigo-500 transition duration-150">Afiliasi</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-indigo-400">Bantuan</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-indigo-500 transition duration-150">FAQ</a></li>
+                        <li><a href="#" class="hover:text-indigo-500 transition duration-150">Pengiriman</a></li>
+                        <li><a href="#" class="hover:text-indigo-500 transition duration-150">Pengembalian</a></li>
+                        <li><a href="#" class="hover:text-indigo-500 transition duration-150">Metode Pembayaran</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-indigo-400">Kategori</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-indigo-500 transition duration-150">iPhone</a></li>
+                        <li><a href="#" class="hover:text-indigo-500 transition duration-150">Samsung</a></li>
+                        <li><a href="#" class="hover:text-indigo-500 transition duration-150">Xiaomi</a></li>
+                        <li><a href="#" class="hover:text-indigo-500 transition duration-150">Ponsel Murah</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-indigo-400">Ikuti Kami</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-indigo-500 transition duration-150">
+                            <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 0C8.795 0 8.358.016 7.15.07c-1.18.053-1.802.247-2.433.475-.623.228-1.164.57-1.704 1.11-.54.54-.882 1.08-1.11 1.703-.228.63-.422 1.253-.475 2.433-.054 1.208-.07 1.645-.07 4.85S.016 15.205.07 16.413c.053 1.18.247 1.802.475 2.433.228.623.57 1.164 1.11 1.704.54.54 1.08 0.882 1.703 1.11.63.228 1.253.422 2.433.475 1.208.054 1.645.07 4.85.07s3.642-.016 4.85-.07c1.18-.053 1.802-.247 2.433-.475.623-.228 1.164-.57 1.704-1.11.54-.54.882-1.08 1.11-1.703.228-.63.422-1.253.475-2.433.054-1.208.07-1.645.07-4.85s-.016-3.642-.07-4.85c-.053-1.18-.247-1.802-.475-2.433-.228-.623-.57-1.164-1.11-1.704-.54-.54-1.08-.882-1.703-1.11-.63-.228-1.253-.422-2.433-.475C15.642.016 15.205 0 12 0zm0 1.95c3.55 0 3.985.013 5.093.06c1.077.048 1.647.234 2.05.385.405.152.665.344.975.654.31.31.502.57.654.975.151.403.337.973.385 2.05.047 1.108.06 1.543.06 5.093s-.013 3.985-.06 5.093c-.048 1.077-.234 1.647-.385 2.05-.152.405-.344.665-.654.975-.31.31-.57.502-.975.654-.403.151-.973.337-2.05.385-1.108.047-1.543.06-5.093.06s-3.985-.013-5.093-.06c-1.077-.048-1.647-.234-2.05-.385-.405-.152-.665-.344-.975-.654-.31-.31-.502-.57-.654-.975-.151-.403-.337-.973-.385-2.05-.047-1.108-.06-1.543-.06-5.093s.013-3.985.06-5.093c.048-1.077.234-1.647.385-2.05.152-.405.344-.665.654-.975.31.31.57.502.975.654.403.151.973.337 2.05-.385C8.015 1.963 8.45 1.95 12 1.95zM12 5.86c-3.415 0-6.19 2.775-6.19 6.19s2.775 6.19 6.19 6.19 6.19-2.775 6.19-6.19-2.775-6.19-6.19-6.19zm0 10.43c-2.345 0-4.24-1.895-4.24-4.24S9.655 7.78 12 7.78s4.24 1.895 4.24 4.24-1.895 4.24-4.24 4.24zm7.53-9.52c-.43 0-.78-.35-.78-.78s.35-.78.78-.78.78.35.78.78-.35.78-.78.78z" clip-rule="evenodd"/></svg>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-indigo-500 transition duration-150">
+                            <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19.638 7.332c.797-.435 1.344-1.173 1.583-2.016.237-.843.061-1.743-.456-2.484a2.983 2.983 0 00-2.417-1.258h-.001a.75.75 0 00-.75.75v.001c0 .414.336.75.75.75h.001a1.483 1.483 0 011.096.536c.264.364.372.846.307 1.31-.064.464-.298.887-.63 1.205-.333.318-.763.493-1.205.474-.442-.02-.878-.173-1.246-.464l-.004-.003-.005-.004-1.792-1.38c-.352-.27-.758-.415-1.174-.411-.795.006-1.545.337-2.095.91-.548.572-.777 1.342-.647 2.112.13.77.585 1.455 1.252 1.897l.004.002.002.001.002.002c-.002.001-.002.001-.004.002l-.004.004c-1.503.626-2.583.568-3.414-.141-.832-.71-1.264-1.782-1.264-2.884v-.001c0-.414-.336-.75-.75-.75s-.75.336-.75.75v.001c0 1.378.508 2.657 1.414 3.633.906.976 2.126 1.637 3.486 1.822v.001c-.004.001-.009.002-.014.004-1.025.076-2.02.261-2.935.548-.916.287-1.758.675-2.502 1.157-.745.482-1.38.988-1.89 1.517l-.006.007c-.413.435-.413 1.144 0 1.58L6.44 19.3c.487.514 1.102.946 1.815 1.266 1.43.639 3.01.996 4.675.996 1.665 0 3.245-.357 4.675-.996.713-.32 1.328-.752 1.815-1.266l.004-.004c.51-.529.945-1.104 1.232-1.724.287-.62.428-1.282.428-1.956 0-.673-.141-1.335-.428-1.956-.287-.62-.722-1.195-1.232-1.724z"/></svg>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-indigo-500 transition duration-150">
+                            <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 0C5.373 0 0 5.373 0 12c0 5.107 3.731 9.351 8.63 10.42v-7.38H5.98v-3.04H8.63V9.168c0-2.618 1.55-4.05 3.93-4.05 1.121 0 2.147.2 2.435.289v2.663h-1.633c-1.283 0-1.533.61-1.533 1.503v1.987h3.314l-.431 3.04h-2.883v7.38C20.269 21.351 24 17.107 24 12c0-6.627-5.373-12-12-12z" clip-rule="evenodd"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-8 pt-8">
+                <p class="text-center text-gray-500 text-sm">
+                    &copy; <span id="current-year"></span> Techno_Hub. Hak Cipta Dilindungi. Desain Modern & Responsif.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+
+    <div id="snackbar" class="fixed bottom-5 left-1/2 transform -translate-x-1/2 bg-green-500 text-white px-6 py-3 rounded-full shadow-lg transition-opacity duration-300 opacity-0 pointer-events-none z-[100]">
+    </div>
+
+    <script>
+        const APP_NAME = "Techno_Hub";
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const menuButton = document.getElementById('mobile-menu-button');
+            const menuIcon = document.getElementById('menu-icon');
+            const closeIcon = document.getElementById('close-icon');
+
+            const isExpanded = menuButton.getAttribute('aria-expanded') === 'true' || false;
+
+            menu.classList.toggle('hidden', isExpanded);
+            menuButton.setAttribute('aria-expanded', String(!isExpanded));
+
+            menuIcon.classList.toggle('hidden', !isExpanded);
+            closeIcon.classList.toggle('hidden', isExpanded);
+        }
+
+        function showSnackbar(message, duration = 3000) {
+            const snackbar = document.getElementById('snackbar');
+            snackbar.textContent = message;
+            
+            snackbar.classList.remove('opacity-0', 'pointer-events-none');
+            snackbar.classList.add('opacity-100');
+
+            setTimeout(() => {
+                snackbar.classList.remove('opacity-100');
+                snackbar.classList.add('opacity-0', 'pointer-events-none');
+            }, duration);
+        }
+
+        function addToCart(productName) {
+            console.log(`Produk ditambahkan ke keranjang: ${productName}`);
+            showSnackbar(`${productName} telah ditambahkan ke keranjang!`, 3000);
+        }
+
+        window.onload = function() {
+            document.getElementById('mobile-menu-button').addEventListener('click', toggleMobileMenu);
+            
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            const mobileLinks = document.querySelectorAll('#mobile-menu a');
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (!document.getElementById('mobile-menu').classList.contains('hidden')) {
+                        toggleMobileMenu();
+                    }
+                });
+            });
+            
+            console.log(`${APP_NAME} dimuat sepenuhnya.`);
+        };
+    </script>
+</body>
+</html>
